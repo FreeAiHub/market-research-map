@@ -1,0 +1,30 @@
+{
+  "Animals & Pets": [
+    { "q": "adopt a dog near me",        "geo": "US", "vol": "60,500", "cpc": "$0.90", "ctr": "12–15%" },
+    { "q": "shelter animals to adopt",   "geo": "US", "vol": "22,200", "cpc": "$0.80", "ctr": "11%" },
+    { "q": "donate to animal rescue",    "geo": "US", "vol": "18,100", "cpc": "$0.60", "ctr": "8%" },
+    { "q": "rescue dogs for adoption",   "geo": "UK", "vol": "14,800", "cpc": "£0.70", "ctr": "10%" },
+    { "q": "Tierheim Hund adoptieren",   "geo": "DE", "vol": "9,900",  "cpc": "€0.50", "ctr": "8%" }
+  ],
+  "Mental Health": [
+    { "q": "free mental health support online", "geo": "US", "vol": "55,000", "cpc": "$2.10", "ctr": "10–12%" },
+    { "q": "free therapy online no cost",       "geo": "US", "vol": "33,100", "cpc": "$3.50", "ctr": "9%" },
+    { "q": "free counseling near me",           "geo": "US", "vol": "27,100", "cpc": "$2.80", "ctr": "8%" },
+    { "q": "free mental health support UK",     "geo": "UK", "vol": "12,100", "cpc": "£1.20", "ctr": "9%" },
+    { "q": "gratis online therapie",            "geo": "NL", "vol": "5,400",  "cpc": "€1.10", "ctr": "7%" }
+  ],
+  "Volunteer": [
+    { "q": "volunteer opportunities near me",      "geo": "US", "vol": "90,500", "cpc": "$0.60", "ctr": "6–8%" },
+    { "q": "how to volunteer locally",             "geo": "US", "vol": "27,100", "cpc": "$0.50", "ctr": "6%" },
+    { "q": "animal shelter volunteer near me",     "geo": "US", "vol": "18,100", "cpc": "$0.70", "ctr": "9%" },
+    { "q": "volunteer work UK",                    "geo": "UK", "vol": "12,100", "cpc": "£0.40", "ctr": "5%" },
+    { "q": "bénévolat près de chez moi",          "geo": "FR", "vol": "8,100",  "cpc": "€0.45", "ctr": "5%" }
+  ],
+  "Arts & Ent.": [
+    { "q": "free art classes online",           "geo": "US", "vol": "33,100", "cpc": "$1.30", "ctr": "13%" },
+    { "q": "free music lessons online",         "geo": "US", "vol": "27,100", "cpc": "$1.50", "ctr": "12%" },
+    { "q": "community arts programs near me",   "geo": "US", "vol": "14,800", "cpc": "$0.90", "ctr": "10%" },
+    { "q": "free creative writing courses",     "geo": "US", "vol": "12,100", "cpc": "$1.20", "ctr": "11%" },
+    { "q": "free online dance classes",         "geo": "UK", "vol": "9,900",  "cpc": "£0.80", "ctr": "10%" }
+  ]
+}

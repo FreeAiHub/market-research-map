@@ -1,0 +1,12 @@
+[
+  { "niche": "Animals & Pets", "geo": "US", "volume": "2.4M", "cpc": "$1.50–3.00", "ctr": "10–13%", "stars": 5, "offer": "Chewy / Rover", "revenue": "$1,500–5,000", "priority": 1 },
+  { "niche": "Mental Health",  "geo": "US", "volume": "1.8M", "cpc": "$4.00–6.00", "ctr": "8–12%",  "stars": 5, "offer": "BetterHelp / Talkspace", "revenue": "$2,000–8,000", "priority": 1 },
+  { "niche": "Arts & Ent.",    "geo": "US", "volume": "5.1M", "cpc": "$1.40–2.00", "ctr": "12–13%", "stars": 4, "offer": "MasterClass / Skillshare", "revenue": "$1,000–4,500", "priority": 1 },
+  { "niche": "Volunteer",      "geo": "US", "volume": "720k", "cpc": "$0.50–1.20", "ctr": "5–7%",   "stars": 5, "offer": "VolunteerMatch / Idealist", "revenue": "$500–2,000", "priority": 2 },
+  { "niche": "Animals & Pets", "geo": "UK", "volume": "890k", "cpc": "£0.80–1.80", "ctr": "9–11%",  "stars": 5, "offer": "PetSupermarket / Vets4Pets", "revenue": "£800–3,000", "priority": 2 },
+  { "niche": "Mental Health",  "geo": "UK", "volume": "640k", "cpc": "£1.50–3.50", "ctr": "7–10%",  "stars": 5, "offer": "Headspace / BetterHelp UK", "revenue": "£1,000–4,000", "priority": 2 },
+  { "niche": "Volunteer",      "geo": "UK", "volume": "310k", "cpc": "£0.40–0.90", "ctr": "5–6%",   "stars": 5, "offer": "Do-it.org / NCVO", "revenue": "£300–1,200", "priority": 3 },
+  { "niche": "Animals & Pets", "geo": "DE", "volume": "450k", "cpc": "€0.60–1.40", "ctr": "7–9%",   "stars": 4, "offer": "Zooplus / Fressnapf", "revenue": "€500–2,000", "priority": 3 },
+  { "niche": "Volunteer",      "geo": "FR", "volume": "280k", "cpc": "€0.50–1.00", "ctr": "4–6%",   "stars": 4, "offer": "France Bénévolat", "revenue": "€200–800", "priority": 3 },
+  { "niche": "Mental Health",  "geo": "NL", "volume": "190k", "cpc": "€1.20–2.50", "ctr": "6–8%",   "stars": 5, "offer": "iPSYCH / 113", "revenue": "€400–1,500", "priority": 3 }
+]

@@ -1,0 +1,16 @@
+{
+  "updatedAt": "2026-03-22",
+  "items": [
+    { "component": "Лендинг LearnForward",  "status": "ready",    "note": "Нужен GA4 ID + реальные ссылки аффилиаток" },
+    { "component": "Ключевые слова",         "status": "ready",    "note": "4 группы, 50+ ключей, max CPC $2" },
+    { "component": "Объявления (RSA)",       "status": "ready",    "note": "3 кампании, 15 заголовков + 4 описания" },
+    { "component": "Аффилиатки",             "status": "ready",    "note": "14 программ по тирам" },
+    { "component": "Трекинг GA4 + UTM",      "status": "ready",    "note": "Структура готова, не внедрён в живой аккаунт" },
+    { "component": "Платный тест",           "status": "pending",  "note": "Ждём ресёрч офферов из 04_offer_research/" },
+    { "component": "Grants аккаунт",         "status": "pending",  "note": "После доказанного ROMI на платном" },
+    { "component": "Реестр аккаунтов",       "status": "ready",    "note": "2 активных + 6 планируемых" },
+    { "component": "Гео-ресёрч",             "status": "ready",    "note": "US/UK/EU, 4 ниши" },
+    { "component": "Воронки",                "status": "ready",    "note": "Animals/MH/Volunteer + инфраструктура" },
+    { "component": "Презентация клиенту",    "status": "ready",    "note": "Opportunity map + budget proposal" }
+  ]
+}

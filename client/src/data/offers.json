@@ -1,0 +1,30 @@
+{
+  "Animals & Pets": {
+    "US": "Chewy ($15), Rover ($20–40), Healthy Paws ($50–80)",
+    "UK": "PetSupermarket (£10), Vets4Pets (£15)",
+    "DE": "Zooplus (€8–12%), Fressnapf (€5)",
+    "FR": "Wamiz (€10)",
+    "NL": "Pets Place (€8)"
+  },
+  "Mental Health": {
+    "US": "BetterHelp ($100–200), Talkspace ($75–150)",
+    "UK": "BetterHelp UK (£80), Headspace (£5/мес)",
+    "DE": "Online-Therapy.com (€50)",
+    "FR": "Moodpath (€10)",
+    "NL": "iPractice (€40)"
+  },
+  "Volunteer": {
+    "US": "VolunteerMatch ($25 CPL), Idealist ($20 CPL)",
+    "UK": "Do-it.org (£10 CPL)",
+    "DE": "Engagiert.de (€8)",
+    "FR": "France Bénévolat (€5)",
+    "NL": "NL Doet (€5)"
+  },
+  "Arts & Ent.": {
+    "US": "MasterClass ($30–50), Skillshare ($7 trial)",
+    "UK": "MasterClass UK (£20)",
+    "DE": "MasterClass DE (€20)",
+    "FR": "MasterClass FR (€20)",
+    "NL": "—"
+  }
+}
